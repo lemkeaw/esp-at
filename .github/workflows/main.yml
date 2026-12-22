@@ -6,6 +6,6 @@ jobs:
   build-esp32s2-mini-at:
     uses: ./.github/workflows/build_template_esp32s2.yml
     with:
-      module_name: SOLO
-      artifacts_name: esp32s2-solo-at
+      module_name: MINI
+      artifacts_name: esp32s2-mini-at
     secrets: inherit
